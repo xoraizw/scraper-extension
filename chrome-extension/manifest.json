@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Twitter/X Timeline Scraper",
+  "version": "1.0.0",
+  "description": "Capture posts from your Twitter/X home timeline feed for research and analysis purposes.",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "https://twitter.com/*",
+    "https://x.com/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  }
+}
+
